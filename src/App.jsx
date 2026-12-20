@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 
-const API_URL = "shoplite-api-matia-c0gharg9adeydha2.westus3-01.azurewebsites.net";
+const API_URL = "https://shoplite-api-matia-c0gharg9adeydha2.westus3-01.azurewebsites.net";
 
 function App() {
   const [products, setProducts] = useState([]);
